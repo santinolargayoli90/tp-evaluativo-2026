@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>APOD - NASA</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+<header>
+
+<h1> Astronomy Picture of the Day</h1>
+
+</header>
+
+
+
+
+<nav class="controles">
+
+<button id="fotoDia">
+Foto del dia
+</button>
+
+<input
+type="date"
+id="fecha">
+
+<button id="buscarFecha">
+Buscar fecha
+</button>
+
+<input
+type="number"
+id="cantidad"
+placeholder="Cantidad (1–10)"
+min="1"
+max="10">
+
+<button id="buscarRandom">
+Fotos aleatorias
+</button>
+
+</nav>
+
+
+
+<section
+style="
+max-width:900px;
+margin:auto;
+text-align:center;
+margin-bottom:50px;
+">
+
+<h2
+style="
+margin-bottom:15px;
+color:#7eb3ff;
+">
+
+Explora el universo
+
+</h2>
+
+<p
+style="
+color:#d4d4d4;
+line-height:1.8;
+">
+
+Cada dia NASA publica una imagen distinta del espacio
+junto con una explicacion cientifica.
+Podes buscar por fecha o generar imagenes aleatorias.
+
+</p>
+
+</section>
+
+
+
+
+<div
+id="error"
+
+style="
+text-align:center;
+color:#ff5e5e;
+margin-bottom:20px;
+font-size:18px;
+">
+
+</div>
+
+
+
+
+<section id="resultado">
+
+
+
+<div class="card">
+
+<img
+src="https://apod.nasa.gov/apod/image/1901/IC405_Abolfath_3952.jpg">
+
+<div class="contenido">
+
+<h2>Nebulosa de la Estrella Flamigera</h2>
+
+<p class="fecha">
+
+2026-06-28
+
+</p>
+
+<p class="descripcion">
+
+Aqui aparecera la descripcion enviada
+desde la API de NASA.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<section
+style="
+margin-top:60px;
+text-align:center;
+">
+
+<h2
+style="
+margin-bottom:20px;
+color:#66a6ff;
+">
+
+Funciones del sitio
+
+</h2>
+
+<div class="controles">
+
+<div class="card">
+
+<div class="contenido">
+
+<h2> Buscar fecha</h2>
+
+<p class="descripcion">
+
+Elegi un dia especifico.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="contenido">
+
+<h2> Aleatorias</h2>
+
+<p class="descripcion">
+
+Genera varias imagenes.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<div class="contenido">
+
+<h2> Actualizacion diaria</h2>
+
+<p class="descripcion">
+
+Cada dia cambia automaticamente.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<footer
+style="
+margin-top:80px;
+text-align:center;
+padding:20px;
+color:#8a8a8a;
+">
+
+<p>
+Santino Largayoli -
+Instituto Vision Tecnologica
+
+</p>
+
+</footer>
+
+
+<script src="index.js"></script>
+
+</body>
+
+</html>
